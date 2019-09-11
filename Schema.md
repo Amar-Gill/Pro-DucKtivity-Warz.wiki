@@ -32,10 +32,10 @@ Round
 
 Habit
 
-game - Foreignkey
-user - Foreignkey
-name - Charfield
-Frequency - Intfield
+* game - Foreignkey
+* user - Foreignkey
+* name - Charfield
+* Frequency - Intfield
 
 Log Habit
 
